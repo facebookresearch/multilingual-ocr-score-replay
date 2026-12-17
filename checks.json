@@ -1,0 +1,12 @@
+{
+  "all_substitutions": 14685,
+  "schema": 1,
+  "with_markup": {
+    "tested": 223,
+    "zero_distance": 35
+  },
+  "without_markup": {
+    "tested": 14289,
+    "zero_distance": 0
+  }
+}

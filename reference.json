@@ -1,0 +1,15 @@
+{
+  "excluded_casefold_only": 173,
+  "pooled": {
+    "denominator": 14512,
+    "zero_distance": 35
+  },
+  "with_markup": {
+    "denominator": 223,
+    "zero_distance": 35
+  },
+  "without_markup": {
+    "denominator": 14289,
+    "zero_distance": 0
+  }
+}
